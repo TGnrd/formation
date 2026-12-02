@@ -11,14 +11,10 @@
             "id": "b31ccda28f55b510",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Bienvenue.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Bienvenue"
+              "title": "Nouvel onglet"
             }
           }
         ]
@@ -99,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Bienvenue.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +113,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Bienvenue.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +155,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Bienvenue.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,11 +178,35 @@
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
-      "bases:Créer une nouvelle base": false
+      "bases:Créer une nouvelle base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "b31ccda28f55b510",
   "lastOpenFiles": [
+    "Cours/Gestion de projet avancé/Valoriser le projet et construire le budget.md",
+    "Cours/Gestion de projet avancé/Sommaire.md",
+    "Cours/Gestion de projet avancé/Planifier le projet.md",
+    "Cours/Gestion de projet avancé/Piloter → indicateurs ,valeur acquise et tableau de bord.md",
+    "Cours/Gestion de projet avancé/Organiser les responsabilités et suivre les actions.md",
+    "Cours/Gestion de projet avancé/Gérer les risques.md",
+    "Cours/Gestion de projet avancé/Gérer son temps et prioriser.md",
+    "Cours/Gestion de projet avancé/Définir la solution technique.md",
+    "Cours/Gestion de projet avancé/Estimer les charges.md",
+    "Cours/Gestion de projet avancé/Communiquer → réunion périodique et compte rendu.md",
+    "Cours/Gestion de projet avancé/Cadrer le projet.md",
+    "Cours/Cadre légale/Sécurité de l'information et conformité.md",
+    "Cours/Cadre légale/Sommaire.md",
+    "Cours/Cadre légale/RSE.md",
+    "Cours/Cadre légale/Protection des données et RGPD.md",
+    "Cours/Cadre légale/Numérique responsable et conformité.md",
+    "Cours/Cadre légale/Les sources du droit.md",
+    "Cours/Cadre légale/Les chartes informatiques.md",
+    "Cours/Cadre légale/Enjeux juridiques des projets informatiques.md",
+    "Cours/Cadre légale/Cadre contractuel.md",
+    "Cours/Gestion de projet avancé",
+    "Cours/Cadre légale",
+    "Cours",
     "Bienvenue.md"
   ]
 }
